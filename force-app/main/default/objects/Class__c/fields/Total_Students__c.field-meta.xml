@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Students__c</fullName>
+    <label>Total Students</label>
+    <type>Number</type>
+    <precision>18</precision>
+    <scale>0</scale>
+    <defaultValue>0</defaultValue>
+    <description>Count of active Student__c records in this class. Maintained by Flow automation (Phase 6) since Student__c relates to Class__c via a Lookup, not Master-Detail, so a native Roll-Up Summary field is not available.</description>
+</CustomField>

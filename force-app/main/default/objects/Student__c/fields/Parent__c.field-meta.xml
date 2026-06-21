@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Parent__c</fullName>
+    <label>Parent</label>
+    <type>Lookup</type>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Students (as Parent)</relationshipLabel>
+    <relationshipName>Students_As_Parent</relationshipName>
+    <deleteConstraint>SetNull</deleteConstraint>
+</CustomField>

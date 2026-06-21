@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pass_Fail__c</fullName>
+    <label>Pass/Fail</label>
+    <type>Text</type>
+    <formula>IF( ISBLANK(Marks_Obtained__c) || ISBLANK(Exam__r.Max_Marks__c) || Exam__r.Max_Marks__c = 0, &quot;&quot;,
+IF( Marks_Obtained__c / Exam__r.Max_Marks__c &gt;= 0.45, &quot;Pass&quot;, &quot;Fail&quot;))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+</CustomField>
