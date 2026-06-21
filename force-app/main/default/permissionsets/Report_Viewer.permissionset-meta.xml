@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Report Viewer</label>
+    <description>Gives all teachers the system-level ability to run reports and dashboards. Which specific report/dashboard folders they can see is configured separately in the Reports and Dashboards phase, via folder sharing.</description>
+    <userPermissions>
+        <name>RunReports</name>
+        <enabled>true</enabled>
+    </userPermissions>
+</PermissionSet>

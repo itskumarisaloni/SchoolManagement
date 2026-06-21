@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingOwnerRules>
+        <fullName>Office_Staff_Sees_Teacher_Owned_Students</fullName>
+        <label>Office Staff Sees Teacher-Owned Students</label>
+        <accessLevel>Read</accessLevel>
+        <sharedFrom>
+            <role>Teacher</role>
+        </sharedFrom>
+        <sharedTo>
+            <role>Office_Staff</role>
+        </sharedTo>
+        <description>Student__c OWD is Private. This rule shares Student records owned by the Teacher role with the Office Staff role, Read-only. Because Fee__c is Master-Detail/ControlledByParent under Student__c, this share cascades automatically to that student's Fee records too - which is the real goal (the plan's "Office Staff Sees All Fees" rule), achieved at the Student level since Fee__c cannot carry its own independent sharing rule. Attendance__c and Exam_Result__c are also ControlledByParent under Student, but Office Staff's profile has no object permission on them at all, so the cascading share has no practical effect there - object permission is checked before record-level sharing.</description>
+    </sharingOwnerRules>
+</SharingRules>
