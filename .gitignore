@@ -42,6 +42,9 @@ $RECYCLE.BIN/
 # Local environment variables
 .env
 
+# Org credentials - never commit usernames/passwords
+ORG_CREDENTIALS.md
+
 # Python Salesforce Functions
 **/__pycache__/
 **/.venv/
