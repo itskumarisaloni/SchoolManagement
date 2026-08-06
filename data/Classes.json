@@ -1,0 +1,5 @@
+{
+    "records": [
+        { "attributes": { "type": "Class__c", "referenceId": "Class1" }, "Name": "Grade 5-A", "Grade__c": "Grade 5", "Section__c": "A", "Class_Teacher__c": "@Teacher1", "Academic_Year__c": "2025-26" }
+    ]
+}

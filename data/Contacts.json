@@ -1,0 +1,10 @@
+{
+    "records": [
+        { "attributes": { "type": "Contact", "referenceId": "TeacherContact1" }, "FirstName": "Priya", "LastName": "Sharma", "Email": "priya.sharma@school.test" },
+        { "attributes": { "type": "Contact", "referenceId": "StudentContact1" }, "FirstName": "Rahul", "LastName": "Kumar", "Email": "rahul.kumar@school.test" },
+        { "attributes": { "type": "Contact", "referenceId": "StudentContact2" }, "FirstName": "Anjali", "LastName": "Singh", "Email": "anjali.singh@school.test" },
+        { "attributes": { "type": "Contact", "referenceId": "StudentContact3" }, "FirstName": "Vikram", "LastName": "Rao", "Email": "vikram.rao@school.test" },
+        { "attributes": { "type": "Contact", "referenceId": "StudentContact4" }, "FirstName": "Sneha", "LastName": "Patel", "Email": "sneha.patel@school.test" },
+        { "attributes": { "type": "Contact", "referenceId": "StudentContact5" }, "FirstName": "Karan", "LastName": "Mehta", "Email": "karan.mehta@school.test" }
+    ]
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>Student__c</baseObject>
+    <category>other</category>
+    <deployed>true</deployed>
+    <description>Report on Student records.</description>
+    <label>Students</label>
+    <sections>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Grade__c</field>
+            <table>Student__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Section__c</field>
+            <table>Student__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Status__c</field>
+            <table>Student__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Enrollment_Date__c</field>
+            <table>Student__c</table>
+        </columns>
+        <masterLabel>Students</masterLabel>
+    </sections>
+</ReportType>

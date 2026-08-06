@@ -4,6 +4,11 @@
     <userLicense>Salesforce</userLicense>
     <description>Teachers: read-only on Class/Teacher/Subject reference data, edit their students, mark attendance and enter exam results, read-only on Fee (with Amount/Receipt/Payment Date hidden for privacy).</description>
 
+    <userPermissions>
+        <name>ApiEnabled</name>
+        <enabled>true</enabled>
+    </userPermissions>
+
     <applicationVisibilities>
         <application>School_Management</application>
         <default>true</default>

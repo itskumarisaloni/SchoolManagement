@@ -1,0 +1,5 @@
+{
+    "records": [
+        { "attributes": { "type": "Teacher__c", "referenceId": "Teacher1" }, "Contact__c": "@TeacherContact1", "Employee_ID__c": "TCH-001", "Subject__c": "Math", "Joining_Date__c": "2024-01-15", "Status__c": "Active", "User__c": "005Sv00000KP2WAIA1" }
+    ]
+}

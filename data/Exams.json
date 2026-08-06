@@ -1,0 +1,5 @@
+{
+    "records": [
+        { "attributes": { "type": "Exam__c", "referenceId": "Exam1" }, "Name": "Mid Term - 2026", "Exam_Type__c": "Mid Term", "Class__c": "@Class1", "Exam_Date__c": "2026-08-10", "Max_Marks__c": 100, "Subject__c": "@Subject1" }
+    ]
+}

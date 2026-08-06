@@ -1,0 +1,9 @@
+{
+    "records": [
+        { "attributes": { "type": "Fee__c", "referenceId": "Fee1" }, "Student__c": "@Student1", "Fee_Type__c": "Tuition", "Amount__c": 5000, "Due_Date__c": "2026-09-01", "Status__c": "Paid", "Payment_Date__c": "2026-08-01", "Receipt_No__c": "RCPT-001" },
+        { "attributes": { "type": "Fee__c", "referenceId": "Fee2" }, "Student__c": "@Student2", "Fee_Type__c": "Tuition", "Amount__c": 5000, "Due_Date__c": "2026-09-01", "Status__c": "Paid", "Payment_Date__c": "2026-08-02", "Receipt_No__c": "RCPT-002" },
+        { "attributes": { "type": "Fee__c", "referenceId": "Fee3" }, "Student__c": "@Student3", "Fee_Type__c": "Tuition", "Amount__c": 5000, "Due_Date__c": "2026-09-01", "Status__c": "Pending" },
+        { "attributes": { "type": "Fee__c", "referenceId": "Fee4" }, "Student__c": "@Student4", "Fee_Type__c": "Tuition", "Amount__c": 5000, "Due_Date__c": "2026-09-01", "Status__c": "Pending" },
+        { "attributes": { "type": "Fee__c", "referenceId": "Fee5" }, "Student__c": "@Student5", "Fee_Type__c": "Sports", "Amount__c": 500, "Due_Date__c": "2026-09-01", "Status__c": "Pending" }
+    ]
+}

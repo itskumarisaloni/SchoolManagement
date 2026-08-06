@@ -1,0 +1,9 @@
+{
+    "records": [
+        { "attributes": { "type": "Exam_Result__c", "referenceId": "Res1" }, "Student__c": "@Student1", "Exam__c": "@Exam1", "Marks_Obtained__c": 85 },
+        { "attributes": { "type": "Exam_Result__c", "referenceId": "Res2" }, "Student__c": "@Student2", "Exam__c": "@Exam1", "Marks_Obtained__c": 60 },
+        { "attributes": { "type": "Exam_Result__c", "referenceId": "Res3" }, "Student__c": "@Student3", "Exam__c": "@Exam1", "Marks_Obtained__c": 40 },
+        { "attributes": { "type": "Exam_Result__c", "referenceId": "Res4" }, "Student__c": "@Student4", "Exam__c": "@Exam1", "Marks_Obtained__c": 92 },
+        { "attributes": { "type": "Exam_Result__c", "referenceId": "Res5" }, "Student__c": "@Student5", "Exam__c": "@Exam1", "Marks_Obtained__c": 55 }
+    ]
+}

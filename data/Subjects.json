@@ -1,0 +1,6 @@
+{
+    "records": [
+        { "attributes": { "type": "Subject__c", "referenceId": "Subject1" }, "Name": "Math", "Class__c": "@Class1", "Teacher__c": "@Teacher1", "Subject_Code__c": "MATH5A", "Periods_Per_Week__c": 6 },
+        { "attributes": { "type": "Subject__c", "referenceId": "Subject2" }, "Name": "English", "Class__c": "@Class1", "Teacher__c": "@Teacher1", "Subject_Code__c": "ENG5A", "Periods_Per_Week__c": 5 }
+    ]
+}

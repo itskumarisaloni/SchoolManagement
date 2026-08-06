@@ -1,0 +1,9 @@
+{
+    "records": [
+        { "attributes": { "type": "Attendance__c", "referenceId": "Att1" }, "Student__c": "@Student1", "Attendance_Date__c": "2026-08-04", "Status__c": "Present", "Marked_By__c": "005Sv00000KP2WAIA1" },
+        { "attributes": { "type": "Attendance__c", "referenceId": "Att2" }, "Student__c": "@Student2", "Attendance_Date__c": "2026-08-04", "Status__c": "Present", "Marked_By__c": "005Sv00000KP2WAIA1" },
+        { "attributes": { "type": "Attendance__c", "referenceId": "Att3" }, "Student__c": "@Student3", "Attendance_Date__c": "2026-08-04", "Status__c": "Absent", "Marked_By__c": "005Sv00000KP2WAIA1" },
+        { "attributes": { "type": "Attendance__c", "referenceId": "Att4" }, "Student__c": "@Student4", "Attendance_Date__c": "2026-08-04", "Status__c": "Present", "Marked_By__c": "005Sv00000KP2WAIA1" },
+        { "attributes": { "type": "Attendance__c", "referenceId": "Att5" }, "Student__c": "@Student5", "Attendance_Date__c": "2026-08-04", "Status__c": "Late", "Marked_By__c": "005Sv00000KP2WAIA1" }
+    ]
+}

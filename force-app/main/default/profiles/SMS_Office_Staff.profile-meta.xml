@@ -4,6 +4,11 @@
     <userLicense>Salesforce</userLicense>
     <description>Office Staff: read-only on reference data, full control of Fee records. No access to Attendance__c/Exam_Result__c (marks/attendance stay private from office staff).</description>
 
+    <userPermissions>
+        <name>ApiEnabled</name>
+        <enabled>true</enabled>
+    </userPermissions>
+
     <applicationVisibilities>
         <application>School_Management</application>
         <default>true</default>

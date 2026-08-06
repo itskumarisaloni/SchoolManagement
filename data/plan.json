@@ -1,0 +1,11 @@
+[
+    { "sobject": "Contact", "saveRefs": true, "files": ["Contacts.json"] },
+    { "sobject": "Teacher__c", "saveRefs": true, "resolveRefs": true, "files": ["Teachers.json"] },
+    { "sobject": "Class__c", "saveRefs": true, "resolveRefs": true, "files": ["Classes.json"] },
+    { "sobject": "Subject__c", "saveRefs": true, "resolveRefs": true, "files": ["Subjects.json"] },
+    { "sobject": "Student__c", "saveRefs": true, "resolveRefs": true, "files": ["Students.json"] },
+    { "sobject": "Attendance__c", "resolveRefs": true, "files": ["Attendance.json"] },
+    { "sobject": "Exam__c", "saveRefs": true, "resolveRefs": true, "files": ["Exams.json"] },
+    { "sobject": "Exam_Result__c", "resolveRefs": true, "files": ["ExamResults.json"] },
+    { "sobject": "Fee__c", "resolveRefs": true, "files": ["Fees.json"] }
+]

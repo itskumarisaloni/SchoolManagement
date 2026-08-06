@@ -1,0 +1,9 @@
+{
+    "records": [
+        { "attributes": { "type": "Student__c", "referenceId": "Student1" }, "Contact__c": "@StudentContact1", "Class__c": "@Class1", "Grade__c": "Grade 5", "Section__c": "A", "Date_of_Birth__c": "2015-04-10", "Enrollment_Date__c": "2025-06-01", "Status__c": "Active" },
+        { "attributes": { "type": "Student__c", "referenceId": "Student2" }, "Contact__c": "@StudentContact2", "Class__c": "@Class1", "Grade__c": "Grade 5", "Section__c": "A", "Date_of_Birth__c": "2015-07-22", "Enrollment_Date__c": "2025-06-01", "Status__c": "Active" },
+        { "attributes": { "type": "Student__c", "referenceId": "Student3" }, "Contact__c": "@StudentContact3", "Class__c": "@Class1", "Grade__c": "Grade 5", "Section__c": "A", "Date_of_Birth__c": "2015-01-30", "Enrollment_Date__c": "2025-06-01", "Status__c": "Active" },
+        { "attributes": { "type": "Student__c", "referenceId": "Student4" }, "Contact__c": "@StudentContact4", "Class__c": "@Class1", "Grade__c": "Grade 5", "Section__c": "A", "Date_of_Birth__c": "2015-11-05", "Enrollment_Date__c": "2025-06-01", "Status__c": "Active" },
+        { "attributes": { "type": "Student__c", "referenceId": "Student5" }, "Contact__c": "@StudentContact5", "Class__c": "@Class1", "Grade__c": "Grade 5", "Section__c": "A", "Date_of_Birth__c": "2015-09-18", "Enrollment_Date__c": "2025-06-01", "Status__c": "Active" }
+    ]
+}

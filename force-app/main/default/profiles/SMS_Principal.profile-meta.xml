@@ -4,6 +4,11 @@
     <userLicense>Salesforce</userLicense>
     <description>Full access to the School Management System. Principal sees and manages everything.</description>
 
+    <userPermissions>
+        <name>ApiEnabled</name>
+        <enabled>true</enabled>
+    </userPermissions>
+
     <applicationVisibilities>
         <application>School_Management</application>
         <default>true</default>
@@ -83,6 +88,7 @@
     <fieldPermissions><field>Teacher__c.Joining_Date__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
     <fieldPermissions><field>Teacher__c.Status__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
     <fieldPermissions><field>Teacher__c.Class_Teacher_Of__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+    <fieldPermissions><field>Teacher__c.User__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
 
     <fieldPermissions><field>Subject__c.Subject_Code__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
     <fieldPermissions><field>Subject__c.Class__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
