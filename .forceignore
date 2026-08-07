@@ -10,3 +10,7 @@ package.xml
 
 # LWC Jest
 **/__tests__/**
+
+# Default permission set groups that ship with the org's built-in Enterprise features,
+# not part of the School Management app — pulled in by source-tracked retrieves as noise.
+force-app/main/default/permissionsetgroups/force__*

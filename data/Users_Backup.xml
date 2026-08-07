@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Backup of hand-created User records for the SchoolManagementScratch org.
+
+  Users have no retrievable Metadata API type (unlike Profiles, Permission Sets, etc.,
+  which live under force-app/main/default/ and can be pulled back with `sf project retrieve start`),
+  so this file is the manual substitute: if the scratch org expires or gets deleted, recreate
+  these users with the field values below (after re-deploying force-app and rebuilding the
+  security model per Student_User_Access_Plan.md).
+
+  Last updated: 2026-08-07
+-->
+<Users>
+
+    <User status="ACTIVE — do not recreate, this is the org's built-in Dev Hub admin">
+        <Username>test-oqn1l0n6xtlc@example.com</Username>
+        <Profile>System Administrator</Profile>
+        <Note>Created automatically by `sf org create scratch`. Credentials in ORG_CREDENTIALS.md (gitignored, not in this file).</Note>
+    </User>
+
+    <User status="DEACTIVATED — retired 2026-08-07">
+        <Username>1785829861936_test-oqn1l0n6xtlc@example.com</Username>
+        <OriginalProfile>SMS_Teacher</OriginalProfile>
+        <CurrentProfile>Minimum Access - Salesforce</CurrentProfile>
+        <Note>Orphaned duplicate Teacher test user — never linked to any Teacher__c record. Deactivated and reassigned off SMS_Teacher so that profile could be deleted from the org.</Note>
+    </User>
+
+    <User status="DEACTIVATED — retired 2026-08-07">
+        <Username>1785829974328_test-oqn1l0n6xtlc@example.com</Username>
+        <OriginalProfile>SMS_Teacher</OriginalProfile>
+        <CurrentProfile>Minimum Access - Salesforce</CurrentProfile>
+        <Note>Was linked to Teacher__c record TCH-0000 (Employee_ID TCH-001) via the Teacher__c.User__c lookup. That lookup was cleared (set to null) before this user was deactivated.</Note>
+    </User>
+
+    <User status="DEACTIVATED — retired 2026-08-07">
+        <Username>1785829993445_test-oqn1l0n6xtlc@example.com</Username>
+        <OriginalProfile>SMS_Principal</OriginalProfile>
+        <CurrentProfile>Minimum Access - Salesforce</CurrentProfile>
+        <Note>Not linked to any custom object record — no cleanup needed beyond deactivation.</Note>
+    </User>
+
+    <User status="PLANNED — create by running scripts/apex/create_student_user.apex">
+        <FirstName>Riya</FirstName>
+        <LastName>Sharma</LastName>
+        <Alias>rsharma</Alias>
+        <Email>riya.sharma.student@schoolmanagement.demo</Email>
+        <UsernamePattern>riya.sharma.student.{timestamp}@schoolmanagement.demo</UsernamePattern>
+        <TimeZoneSidKey>America/Los_Angeles</TimeZoneSidKey>
+        <LocaleSidKey>en_US</LocaleSidKey>
+        <EmailEncodingKey>UTF-8</EmailEncodingKey>
+        <LanguageLocaleKey>en_US</LanguageLocaleKey>
+        <ProfileAtCreation>Minimum Access - Salesforce</ProfileAtCreation>
+        <ProfileToSwitchToAfterManualBuild>SMS_Student</ProfileToSwitchToAfterManualBuild>
+        <Note>See Student_User_Access_Plan.md (Notes project) for full reasoning and the manual Setup steps to build the SMS_Student profile from scratch.</Note>
+    </User>
+
+</Users>
